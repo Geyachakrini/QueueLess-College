@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.QueueLessCollege" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ql_teal_500</item>
+        <item name="colorOnPrimary">@color/ql_navy_900</item>
+        <item name="colorPrimaryContainer">@color/ql_indigo_800</item>
+        <item name="colorOnPrimaryContainer">@color/ql_text_primary_dark</item>
+
+        <item name="colorSecondary">@color/ql_aqua_400</item>
+        <item name="colorOnSecondary">@color/ql_navy_900</item>
+        <item name="colorSecondaryContainer">@color/ql_surface_variant_dark</item>
+        <item name="colorOnSecondaryContainer">@color/ql_text_primary_dark</item>
+
+        <item name="colorTertiary">@color/ql_library_accent</item>
+        <item name="colorOnTertiary">@color/ql_text_primary_dark</item>
+
+        <item name="android:colorBackground">@color/ql_bg_dark</item>
+        <item name="colorSurface">@color/ql_surface_dark</item>
+        <item name="colorOnSurface">@color/ql_text_primary_dark</item>
+        <item name="colorOnSurfaceVariant">@color/ql_text_secondary_dark</item>
+        <item name="colorOutline">@color/ql_outline_dark</item>
+        <item name="colorError">@color/ql_error</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/ql_surface_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

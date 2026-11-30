@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/ql_surface"
+    android:orientation="vertical"
+    android:padding="@dimen/ql_spacing_lg">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:background="@color/ql_outline" />
+
+    <TextView
+        android:id="@+id/tvPassModule"
+        style="@style/TextAppearance.QueueLess.Caption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ql_spacing_md"
+        android:background="@drawable/bg_badge_teal"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="4dp"
+        android:textColor="@color/ql_teal_600" />
+
+    <TextView
+        android:id="@+id/tvPassTitle"
+        style="@style/TextAppearance.QueueLess.Headline"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ql_spacing_sm" />
+
+    <TextView
+        android:id="@+id/tvPassRef"
+        style="@style/TextAppearance.QueueLess.Title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/ql_indigo_500" />
+
+    <TextView
+        android:id="@+id/tvPassSubtitle"
+        style="@style/TextAppearance.QueueLess.Body"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp" />
+
+    <com.google.android.material.card.MaterialCardView
+        style="@style/Widget.QueueLess.Card"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/ql_spacing_lg"
+        app:cardBackgroundColor="@android:color/white">
+
+        <ImageView
+            android:id="@+id/ivPassQr"
+            android:layout_width="210dp"
+            android:layout_height="210dp"
+            android:contentDescription="Smart Queue Pass QR Code"
+            android:padding="@dimen/ql_spacing_md" />
+    </com.google.android.material.card.MaterialCardView>
+
+    <TextView
+        android:id="@+id/tvPassEta"
+        style="@style/TextAppearance.QueueLess.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ql_spacing_md"
+        android:gravity="center" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCloseQrPass"
+        style="@style/Widget.QueueLess.PrimaryButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ql_spacing_lg"
+        android:text="Close Pass" />
+
+</LinearLayout>

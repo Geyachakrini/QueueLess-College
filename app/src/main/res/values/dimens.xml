@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="ql_spacing_xs">4dp</dimen>
+    <dimen name="ql_spacing_sm">8dp</dimen>
+    <dimen name="ql_spacing_md">16dp</dimen>
+    <dimen name="ql_spacing_lg">24dp</dimen>
+    <dimen name="ql_spacing_xl">32dp</dimen>
+
+    <dimen name="ql_radius_sm">12dp</dimen>
+    <dimen name="ql_radius_md">16dp</dimen>
+    <dimen name="ql_radius_lg">24dp</dimen>
+    <dimen name="ql_radius_pill">999dp</dimen>
+
+    <dimen name="ql_button_height">54dp</dimen>
+    <dimen name="ql_touch_min">48dp</dimen>
+</resources>

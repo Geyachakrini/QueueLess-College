@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_student_tabs"
+    app:startDestination="@id/studentHomeTab">
+
+    <fragment
+        android:id="@+id/studentHomeTab"
+        android:name="com.queueless.college.ui.student.StudentHomeFragment"
+        android:label="@string/nav_home" />
+
+    <fragment
+        android:id="@+id/studentServicesTab"
+        android:name="com.queueless.college.ui.student.StudentServicesFragment"
+        android:label="@string/nav_services">
+        <action
+            android:id="@+id/action_services_to_admin_services"
+            app:destination="@id/adminServicesFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left" />
+        <action
+            android:id="@+id/action_services_to_canteen_menu"
+            app:destination="@id/canteenMenuFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left" />
+        <action
+            android:id="@+id/action_services_to_library_catalog"
+            app:destination="@id/libraryCatalogFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/libraryCatalogFragment"
+        android:name="com.queueless.college.ui.library.LibraryCatalogFragment"
+        android:label="Digital Library" />
+
+    <fragment
+        android:id="@+id/canteenMenuFragment"
+        android:name="com.queueless.college.ui.canteen.CanteenMenuFragment"
+        android:label="Smart Canteen" />
+
+    <fragment
+        android:id="@+id/adminServicesFragment"
+        android:name="com.queueless.college.ui.student.AdminServicesFragment"
+        android:label="Administration">
+        <action
+            android:id="@+id/action_admin_services_to_detail"
+            app:destination="@id/adminServiceDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/adminServiceDetailFragment"
+        android:name="com.queueless.college.ui.student.AdminServiceDetailFragment"
+        android:label="Service Details" />
+
+    <fragment
+        android:id="@+id/studentActivitiesTab"
+        android:name="com.queueless.college.ui.student.StudentActivitiesFragment"
+        android:label="@string/nav_activities" />
+
+    <fragment
+        android:id="@+id/studentNotificationsTab"
+        android:name="com.queueless.college.ui.student.StudentNotificationsFragment"
+        android:label="@string/nav_notifications" />
+
+    <fragment
+        android:id="@+id/studentProfileTab"
+        android:name="com.queueless.college.ui.student.StudentProfileFragment"
+        android:label="@string/nav_profile" />
+
+</navigation>

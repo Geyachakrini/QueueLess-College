@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/ql_surface"
+    android:orientation="vertical"
+    android:padding="@dimen/ql_spacing_lg">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:background="@color/ql_outline" />
+
+    <TextView
+        style="@style/TextAppearance.QueueLess.Headline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ql_spacing_md"
+        android:text="Review Order" />
+
+    <TextView
+        android:id="@+id/tvCartItemsList"
+        style="@style/TextAppearance.QueueLess.Body"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        style="@style/TextAppearance.QueueLess.Caption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ql_spacing_md"
+        android:text="SELECT PICKUP SLOT" />
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/chipGroupPickupSlot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        app:selectionRequired="true"
+        app:singleSelection="true">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipSlotAsap"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="ASAP (~10m)" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipSlotBreak"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="11:30 AM Break" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipSlotLunch"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1:15 PM Lunch" />
+    </com.google.android.material.chip.ChipGroup>
+
+    <TextView
+        android:id="@+id/tvCartTotal"
+        style="@style/TextAppearance.QueueLess.Title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ql_spacing_md"
+        android:textColor="@color/ql_canteen_accent" />
+
+    <TextView
+        style="@style/TextAppearance.QueueLess.Caption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Payment Mode: Pay at Counter" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnPlaceOrder"
+        style="@style/Widget.QueueLess.PrimaryButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ql_spacing_lg"
+        android:text="Place Canteen Order" />
+
+</LinearLayout>

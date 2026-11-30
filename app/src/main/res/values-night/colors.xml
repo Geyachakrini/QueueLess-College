@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ql_background">@color/ql_bg_dark</color>
+    <color name="ql_surface">@color/ql_surface_dark</color>
+    <color name="ql_surface_variant">@color/ql_surface_variant_dark</color>
+    <color name="ql_outline">@color/ql_outline_dark</color>
+    <color name="ql_text_primary">@color/ql_text_primary_dark</color>
+    <color name="ql_text_secondary">@color/ql_text_secondary_dark</color>
+    <color name="ql_admin_tint_bg">@color/ql_admin_container_dark</color>
+    <color name="ql_canteen_tint_bg">@color/ql_canteen_container_dark</color>
+    <color name="ql_library_tint_bg">@color/ql_library_container_dark</color>
+    <color name="ql_amber_tint_bg">@color/ql_amber_container_dark</color>
+    <color name="ql_error_tint_bg">@color/ql_error_container_dark</color>
+    <color name="ql_teal_tint_bg">#16363A</color>
+</resources>

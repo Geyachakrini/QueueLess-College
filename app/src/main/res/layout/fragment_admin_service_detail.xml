@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ql_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/ql_spacing_lg">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBackDetail"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minWidth="0dp"
+            android:paddingHorizontal="0dp"
+            android:text="← All Services" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_card_hero_rounded"
+            android:orientation="vertical"
+            android:padding="@dimen/ql_spacing_lg">
+
+            <TextView
+                android:id="@+id/tvDetailDeptCounter"
+                style="@style/TextAppearance.QueueLess.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/ql_aqua_400" />
+
+            <TextView
+                android:id="@+id/tvDetailServiceName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/ql_text_primary_dark"
+                android:textSize="22sp" />
+
+            <TextView
+                android:id="@+id/tvDetailDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/ql_text_secondary_dark"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- Live Queue Snapshot -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ql_spacing_md"
+            android:orientation="horizontal">
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.QueueLess.Card"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+
+                    <TextView
+                        style="@style/TextAppearance.QueueLess.Caption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="NOW SERVING" />
+
+                    <TextView
+                        android:id="@+id/tvNowServing"
+                        style="@style/TextAppearance.QueueLess.Headline"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:textColor="@color/ql_admin_accent" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.QueueLess.Card"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="3dp"
+                android:layout_weight="1">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+
+                    <TextView
+                        style="@style/TextAppearance.QueueLess.Caption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="IN QUEUE" />
+
+                    <TextView
+                        android:id="@+id/tvWaitingAhead"
+                        style="@style/TextAppearance.QueueLess.Headline"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.QueueLess.Card"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+
+                    <TextView
+                        style="@style/TextAppearance.QueueLess.Caption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="EST. WAIT" />
+
+                    <TextView
+                        android:id="@+id/tvEstimatedWait"
+                        style="@style/TextAppearance.QueueLess.Headline"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:textColor="@color/ql_teal_600" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <!-- Class-Aware Smart Scheduling Warning -->
+        <LinearLayout
+            android:id="@+id/bannerClassOverlapWarning"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ql_spacing_md"
+            android:background="@drawable/bg_banner_demo"
+            android:orientation="vertical"
+            android:padding="@dimen/ql_spacing_md"
+            android:visibility="gone">
+
+            <TextView
+                style="@style/TextAppearance.QueueLess.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Class-Aware Smart Alert"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tvClassOverlapMessage"
+                style="@style/TextAppearance.QueueLess.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Required Documents Checklist -->
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.QueueLess.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ql_spacing_md">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/ql_spacing_md">
+
+                <TextView
+                    style="@style/TextAppearance.QueueLess.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Required Document Checklist" />
+
+                <TextView
+                    style="@style/TextAppearance.QueueLess.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Confirm you have these documents before booking your token."
+                    android:textSize="12sp" />
+
+                <LinearLayout
+                    android:id="@+id/layoutChecklistContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="vertical" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.QueueLess.TextInputLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ql_spacing_md"
+            android:hint="Purpose / Query Note (optional)">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etTokenNotes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textCapSentences" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGenerateToken"
+            style="@style/Widget.QueueLess.PrimaryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ql_spacing_lg"
+            android:text="Generate Digital Token" />
+
+    </LinearLayout>
+</ScrollView>

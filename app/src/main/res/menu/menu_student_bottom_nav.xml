@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/studentHomeTab"
+        android:icon="@drawable/ic_nav_home"
+        android:title="@string/nav_home" />
+    <item
+        android:id="@+id/studentServicesTab"
+        android:icon="@drawable/ic_nav_services"
+        android:title="@string/nav_services" />
+    <item
+        android:id="@+id/studentActivitiesTab"
+        android:icon="@drawable/ic_nav_activities"
+        android:title="@string/nav_activities" />
+    <item
+        android:id="@+id/studentNotificationsTab"
+        android:icon="@drawable/ic_nav_notifications"
+        android:title="@string/nav_notifications" />
+    <item
+        android:id="@+id/studentProfileTab"
+        android:icon="@drawable/ic_nav_profile"
+        android:title="@string/nav_profile" />
+</menu>

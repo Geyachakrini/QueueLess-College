@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Core Palette -->
+    <color name="ql_navy_950">#0B1120</color>
+    <color name="ql_navy_900">#10182B</color>
+    <color name="ql_navy_800">#19243B</color>
+    <color name="ql_indigo_800">#202B50</color>
+    <color name="ql_indigo_600">#3B4B85</color>
+    <color name="ql_indigo_500">#4E62AC</color>
+
+    <!-- Primary Accents -->
+    <color name="ql_teal_500">#27D7B0</color>
+    <color name="ql_teal_600">#16B392</color>
+    <color name="ql_teal_100">#D8FAF1</color>
+    <color name="ql_aqua_400">#64E6D0</color>
+
+    <!-- Module Identity Accents -->
+    <!-- Administration: Electric Blue & Indigo -->
+    <color name="ql_admin_accent">#3D7BFF</color>
+    <color name="ql_admin_container">#E8F0FF</color>
+    <color name="ql_admin_container_dark">#1A2C4E</color>
+
+    <!-- Canteen: Coral & Warm Orange -->
+    <color name="ql_canteen_accent">#FF806E</color>
+    <color name="ql_canteen_container">#FFECE9</color>
+    <color name="ql_canteen_container_dark">#422227</color>
+
+    <!-- Library: Violet & Lavender -->
+    <color name="ql_library_accent">#9875FF</color>
+    <color name="ql_library_container">#EFEAFF</color>
+    <color name="ql_library_container_dark">#2E2352</color>
+
+    <!-- Campus Pulse & Warnings -->
+    <color name="ql_amber_400">#FFBD69</color>
+    <color name="ql_amber_container">#FFF4E2</color>
+    <color name="ql_amber_container_dark">#3F2F1B</color>
+
+    <!-- Light Surface & Text Tokens -->
+    <color name="ql_bg_light">#F5F7FC</color>
+    <color name="ql_surface_light">#FFFFFF</color>
+    <color name="ql_surface_variant_light">#EBF0FA</color>
+    <color name="ql_outline_light">#DCE3F0</color>
+    <color name="ql_text_primary_light">#17223B</color>
+    <color name="ql_text_secondary_light">#758198</color>
+
+    <!-- Dark Surface & Text Tokens -->
+    <color name="ql_bg_dark">#10182B</color>
+    <color name="ql_surface_dark">#19243B</color>
+    <color name="ql_surface_variant_dark">#22304D</color>
+    <color name="ql_outline_dark">#2C3C5E</color>
+    <color name="ql_text_primary_dark">#F4F7FF</color>
+    <color name="ql_text_secondary_dark">#A8B4C9</color>
+
+    <!-- Semantic Status Colors -->
+    <color name="ql_success">#1BC48D</color>
+    <color name="ql_warning">#FFAA44</color>
+    <color name="ql_error">#FF5A65</color>
+    <color name="ql_error_container">#FFE8EA</color>
+    <color name="ql_error_container_dark">#441A22</color>
+
+    <!-- Adaptive Defaults (overridden in values-night) -->
+    <color name="ql_background">@color/ql_bg_light</color>
+    <color name="ql_surface">@color/ql_surface_light</color>
+    <color name="ql_surface_variant">@color/ql_surface_variant_light</color>
+    <color name="ql_outline">@color/ql_outline_light</color>
+    <color name="ql_text_primary">@color/ql_text_primary_light</color>
+    <color name="ql_text_secondary">@color/ql_text_secondary_light</color>
+    <color name="ql_admin_tint_bg">@color/ql_admin_container</color>
+    <color name="ql_canteen_tint_bg">@color/ql_canteen_container</color>
+    <color name="ql_library_tint_bg">@color/ql_library_container</color>
+    <color name="ql_amber_tint_bg">@color/ql_amber_container</color>
+    <color name="ql_error_tint_bg">@color/ql_error_container</color>
+    <color name="ql_teal_tint_bg">@color/ql_teal_100</color>
+</resources>

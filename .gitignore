@@ -1,0 +1,18 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+local.properties
+*.hprof
+.cxx/
+
+# Firebase credentials (keep private; commit google-services.json.template instead)
+app/google-services.json
+
+# OS
+.DS_Store
+Thumbs.db

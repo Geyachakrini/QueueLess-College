@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QueueLess College</string>
+    <string name="app_tagline">One App. Three Services. Zero Unnecessary Queues.</string>
+
+    <!-- Splash & Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_title_1">Skip Campus Lines</string>
+    <string name="onboarding_desc_1">Generate live digital queue tokens for bonafide certificates, transcripts, and exam office queries with real-time wait predictions.</string>
+    <string name="onboarding_title_2">Pre-Order Canteen Meals</string>
+    <string name="onboarding_desc_2">Browse live canteen availability, pick your collection slot, and scan your pickup QR without standing in break-time queues.</string>
+    <string name="onboarding_title_3">Smart Library Reservations</string>
+    <string name="onboarding_desc_3">Search shelves, reserve books instantly, join return waitlists, and track every campus activity in one unified dashboard.</string>
+
+    <!-- Auth -->
+    <string name="auth_welcome_title">Welcome back</string>
+    <string name="auth_welcome_subtitle">Sign in with your campus account to continue</string>
+    <string name="auth_register_title">Create Campus Account</string>
+    <string name="auth_register_subtitle">Register your student profile to access all three campus services</string>
+    <string name="auth_forgot_title">Reset Password</string>
+    <string name="auth_forgot_subtitle">Enter your registered college email and we will send reset instructions</string>
+
+    <string name="label_full_name">Full Name</string>
+    <string name="label_email">College Email</string>
+    <string name="label_student_id">Student ID</string>
+    <string name="label_department">Department</string>
+    <string name="label_semester">Semester</string>
+    <string name="label_password">Password</string>
+    <string name="label_confirm_password">Confirm Password</string>
+    <string name="action_sign_in">Sign In</string>
+    <string name="action_create_account">Create Account</string>
+    <string name="action_send_reset">Send Reset Link</string>
+    <string name="action_forgot_password">Forgot password?</string>
+    <string name="action_no_account">New to QueueLess? Create account</string>
+    <string name="action_have_account">Already have an account? Sign in</string>
+    <string name="action_back_to_login">Back to Sign In</string>
+    <string name="action_sign_out">Sign Out</string>
+
+    <!-- Demo Mode Banner & Quick Access -->
+    <string name="demo_mode_title">Local Demo Preview Mode</string>
+    <string name="demo_mode_subtitle">Firebase google-services.json is not yet added. Preview any role locally or connect Firebase to enable live cloud auth.</string>
+    <string name="demo_quick_login_label">Quick Demo Access (Preview Roles)</string>
+    <string name="role_student">Student</string>
+    <string name="role_staff">Staff</string>
+    <string name="role_admin">Admin</string>
+
+    <!-- Validation & Feedback -->
+    <string name="err_name_required">Please enter your full name</string>
+    <string name="err_email_invalid">Please enter a valid college email address</string>
+    <string name="err_student_id_required">Please enter your student ID</string>
+    <string name="err_password_short">Password must be at least 6 characters</string>
+    <string name="err_password_mismatch">Passwords do not match</string>
+    <string name="msg_reset_sent">Password reset link instructions prepared for %1$s</string>
+
+    <!-- Role Dashboard Shells -->
+    <string name="nav_home">Home</string>
+    <string name="nav_services">Services</string>
+    <string name="nav_activities">Activities</string>
+    <string name="nav_notifications">Alerts</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="student_greeting">Good campus day,</string>
+    <string name="student_shell_badge">Student Workspace • Phase 1 Ready</string>
+    <string name="staff_shell_badge">Staff Operations Console</string>
+    <string name="admin_shell_badge">Administrator Control Center</string>
+
+    <string name="module_admin_title">Administration &amp; Exams</string>
+    <string name="module_admin_sub">Digital tokens • Document checklists</string>
+    <string name="module_canteen_title">Smart Canteen</string>
+    <string name="module_canteen_sub">Live menu • Pay-at-counter pickup</string>
+    <string name="module_library_title">Digital Library</string>
+    <string name="module_library_sub">Book search • Shelf reservations</string>
+    <string name="coming_phase_notice">Module details &amp; live workflows arrive in Phases 2–5.</string>
+</resources>
